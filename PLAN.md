@@ -41,4 +41,4 @@ Create reusable invitation links, collect recommendations, and approve them from
 
 ## Frontend preview
 
-Install with `pnpm install` and run `pnpm dev`. The landing page opens the demo invitation, dashboard, and public preview. Use sample information in this preview. Changes are stored in that browser and carry across tabs on the same origin.
+Install with `npm install` and run `npm run dev`. The landing page opens the demo invitation, dashboard, and public preview. Use sample information in this preview. Changes are stored in that browser and carry across tabs on the same origin.
