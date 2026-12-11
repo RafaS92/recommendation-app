@@ -1,0 +1,22 @@
+{
+  "documentTitle": "Unas palabras tuyas · Rafael Valdez",
+  "switchLanguage": "Cambiar a inglés",
+  "welcome": "¡Hola!",
+  "heading": "Unas palabras tuyas",
+  "introduction": "Hola, estoy reuniendo algunas palabras de personas con las que he tenido el gusto de colaborar o para quienes he realizado proyectos. Me encantaría conocer tu experiencia.",
+  "aboutYou": "Sobre ti",
+  "displayName": "Nombre para mostrar",
+  "displayNamePlaceholder": "Tu nombre",
+  "relationship": "¿Cómo nos conocemos?",
+  "relationshipPlaceholder": "Ej. Excompañero de equipo",
+  "role": "Cargo",
+  "rolePlaceholder": "Ej. Diseñadora de producto",
+  "organization": "Organización",
+  "organizationPlaceholder": "Ej. Nombre de la empresa",
+  "optional": "Opcional",
+  "recommendation": "Tu recomendación",
+  "recommendationPlaceholder": "¿En qué trabajamos juntos? ¿Qué destacarías de la experiencia?",
+  "permission": "Autorizo a Rafael a publicar esta recomendación en su sitio web.",
+  "submit": "Enviar recomendación",
+  "preview": "Vista previa del diseño"
+}

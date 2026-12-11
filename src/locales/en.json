@@ -1,0 +1,22 @@
+{
+  "documentTitle": "A few words from you · Rafael Valdez",
+  "switchLanguage": "Switch to Spanish",
+  "welcome": "Hello there",
+  "heading": "A few words from you",
+  "introduction": "Hey, I’m gathering a few kind words from people I’ve had the pleasure of working with or doing projects for. I’d love to hear from you.",
+  "aboutYou": "About you",
+  "displayName": "Display name",
+  "displayNamePlaceholder": "Your name",
+  "relationship": "Relationship",
+  "relationshipPlaceholder": "e.g. Former teammate",
+  "role": "Title",
+  "rolePlaceholder": "e.g. Product designer",
+  "organization": "Organization",
+  "organizationPlaceholder": "e.g. Company name",
+  "optional": "Optional",
+  "recommendation": "Your recommendation",
+  "recommendationPlaceholder": "What did we work on together? What stood out to you?",
+  "permission": "I give Rafael permission to publish this recommendation on his website.",
+  "submit": "Submit recommendation",
+  "preview": "Design preview only"
+}
