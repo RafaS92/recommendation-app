@@ -17,11 +17,11 @@ export function RecommendationForm({ language }: { language: Language }) {
             <input name="relationship" placeholder={copy.relationshipPlaceholder} required />
           </label>
           <label className="field">
-            <span>{copy.role} <small>{copy.optional}</small></span>
+            <span>{copy.role}</span>
             <input name="title" autoComplete="organization-title" placeholder={copy.rolePlaceholder} />
           </label>
           <label className="field">
-            <span>{copy.organization} <small>{copy.optional}</small></span>
+            <span>{copy.organization}</span>
             <input name="organization" autoComplete="organization" placeholder={copy.organizationPlaceholder} />
           </label>
         </div>
@@ -34,19 +34,19 @@ export function RecommendationForm({ language }: { language: Language }) {
         <textarea name="recommendation" rows={6} placeholder={copy.recommendationPlaceholder} required />
       </label>
 
-      <label className="consent">
-        <input type="checkbox" name="permissionToPublish" required />
-        <span>
-          {copy.permission}
-          <span className="required-mark" aria-hidden="true"> *</span>
-        </span>
+      <label className="field">
+        <span>{copy.oneWord} <span className="required-mark" aria-hidden="true">*</span></span>
+        <input
+          name="oneWord"
+          pattern="\s*\p{L}[\p{L}\p{M}]*(?:['’\-]\p{L}[\p{L}\p{M}]*)*\s*"
+          required
+        />
       </label>
 
       <div className="form-actions">
-        <button type="submit" aria-describedby="preview-note" disabled>
+        <button type="submit" disabled>
           {copy.submit} <span aria-hidden="true">→</span>
         </button>
-        <p id="preview-note">{copy.preview}</p>
       </div>
     </form>
   )

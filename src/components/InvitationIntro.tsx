@@ -5,13 +5,19 @@ export function InvitationIntro({ language }: { language: Language }) {
 
   return (
     <section className="invitation-intro" aria-labelledby="invitation-title">
-      <p className="eyebrow">{copy.welcome}</p>
-      <h1 id="invitation-title">{copy.heading}<span>.</span></h1>
+      <p className="eyebrow">
+        {copy.welcome}
+        <img src="/taco-min.png" alt="" width="24" height="24" />
+      </p>
+      <h1 id="invitation-title">{copy.heading.slice(0, -1)}<span>{copy.heading.slice(-1)}</span></h1>
       <p className="greeting">{copy.introduction}</p>
-      <div className="quote-art" aria-hidden="true">
-        <div className="quote-orbit" />
-        <span className="quote-mark">“</span>
-      </div>
+      <img
+        className="rafa-illustration"
+        src="/Software Engineer at a Triple-Monitor Desk (1).png"
+        alt=""
+        width="1536"
+        height="1024"
+      />
     </section>
   )
 }
