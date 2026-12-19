@@ -98,7 +98,7 @@ textarea {
   gap: 0.65rem;
   margin: 0 0 1.15rem;
   color: #f8afc5;
-  font-size: 0.73rem;
+  font-size: 1rem;
   font-weight: 700;
   letter-spacing: 0.16em;
   text-transform: uppercase;
@@ -133,46 +133,11 @@ h1 span,
   line-height: 1.65;
 }
 
-.quote-art {
-  position: relative;
-  display: grid;
-  place-items: center;
-  width: 15rem;
-  height: 15rem;
+.rafa-illustration {
+  display: block;
+  width: 100%;
+  height: auto;
   margin-top: 1.2rem;
-  isolation: isolate;
-  user-select: none;
-}
-
-.quote-orbit,
-.quote-orbit::before,
-.quote-orbit::after {
-  position: absolute;
-  border: 1px solid #29384f;
-  border-radius: 50%;
-}
-
-.quote-orbit {
-  z-index: -1;
-  inset: 1.05rem;
-  background: radial-gradient(circle at 50% 55%, #19263b, transparent 72%);
-}
-
-.quote-orbit::before {
-  inset: 0.88rem;
-  content: '';
-}
-
-.quote-orbit::after {
-  inset: -0.9rem;
-  border-color: #203045;
-  content: '';
-}
-
-.quote-mark {
-  margin-top: 4.5rem;
-  color: var(--accent);
-  font: 12.5rem / 0.83 Georgia, serif;
 }
 
 .recommendation-form {
@@ -217,13 +182,6 @@ legend {
   font-weight: 700;
 }
 
-.field small {
-  margin-inline-start: 0.25rem;
-  color: var(--muted);
-  font-size: 0.76rem;
-  font-weight: 400;
-}
-
 .field input,
 .field textarea {
   width: 100%;
@@ -257,25 +215,6 @@ legend {
   outline-offset: 3px;
 }
 
-.consent {
-  display: grid;
-  grid-template-columns: auto 1fr;
-  align-items: start;
-  gap: 0.7rem;
-  padding-top: 1.15rem;
-  border-top: 1px solid #2b3b52;
-  color: #d7dfeb;
-  font-size: 0.875rem;
-  line-height: 1.5;
-  cursor: pointer;
-}
-
-.consent input {
-  width: 1.125rem;
-  height: 1.125rem;
-  margin: 0.08rem 0 0;
-  accent-color: var(--accent);
-}
 
 .form-actions {
   display: flex;
@@ -303,12 +242,6 @@ legend {
   cursor: not-allowed;
 }
 
-.form-actions p {
-  margin: 0;
-  color: var(--muted);
-  font-size: 0.8rem;
-}
-
 @media (max-width: 61rem) {
   .page-width {
     width: min(100% - 3rem, 42rem);
@@ -328,7 +261,7 @@ legend {
     font-size: clamp(2.25rem, 7.7vw, 4.05rem);
   }
 
-  .quote-art {
+  .rafa-illustration {
     display: none;
   }
 }
